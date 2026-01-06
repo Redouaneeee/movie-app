@@ -1,0 +1,40 @@
+# VibeFlix - Movie Discovery App 🎬
+
+![VibeFlix Banner](https://via.placeholder.com/800x200/1a1a2e/ffffff?text=VibeFlix+Movie+Discovery+with+Animations)
+
+A stunning, fully animated movie discovery application with real-time search, 3D effects, and comprehensive movie details. Built with pure HTML, CSS, and JavaScript using the OMDB API.
+
+## ✨ Features
+
+### 🎨 **Visual Design & Animations**
+- **Dark Theme UI** - Modern dark interface with gradient purple/pink/teal accents
+- **Animated Background** - Moving particles, floating gradient shapes, and light rays
+- **3D Card Effects** - Movie cards tilt and float with 3D perspective on hover
+- **Glowing Elements** - Pulse and glow animations on interactive elements
+- **Smooth Transitions** - All animations use hardware-accelerated CSS transforms
+- **Ripple Effects** - Click animations with ripple waves
+- **Typing Indicator** - Visual feedback during search typing
+
+### 🎬 **Movie Discovery & Interaction**
+- **Real-time Search** - Instant movie search with 500ms debouncing
+- **Featured Section** - "Trending Now" movies with 3D hover effects
+- **Detailed Modal** - Complete movie information (plot, cast, ratings, box office, etc.)
+- **View Counter** - Tracks unique movies viewed with animations
+- **Load More** - Infinite scrolling with animated button
+- **Search Suggestions** - Clickable search examples that cycle randomly
+- **Keyboard Shortcuts** - Ctrl+K for search, Esc to close modal
+
+### 📱 **Responsive & Accessible**
+- **Mobile-First Design** - Perfect experience on all screen sizes
+- **Touch Optimized** - Works flawlessly on mobile devices
+- **Accessibility** - Proper contrast ratios and keyboard navigation
+- **Custom Scrollbar** - Styled scrollbar matching the theme
+- **Performance Optimized** - Efficient animations and lazy loading
+
+### 🔧 **Technical Excellence**
+- **OMDB API Integration** - Real movie data with detailed information
+- **Error Handling** - Graceful error states with retry functionality
+- **Loading States** - Beautiful spinner animations during API calls
+- **Modern CSS** - CSS Grid, Flexbox, and CSS Custom Properties
+- **Clean JavaScript** - ES6+ with async/await and modular structure
+
